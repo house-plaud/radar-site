@@ -1,0 +1,909 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%228%22 r=%227%22 fill=%22none%22 stroke=%22%230A6273%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%228%22 cy=%228%22 r=%222.5%22 fill=%22%230A6273%22/%3E%3C/svg%3E">
+<title>资讯周报 · 2026-W49</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#F1F4F7; --surface:#FBFCFD; --surface-2:#E9EEF3;
+  --ink:#131B25; --ink-soft:#33414F; --dim:#5C6B7A; --faint:#5F6E7C;
+  --rule:#D7DEE6; --signal:#0A6273; --heat:#9C4426; --on-heat:#fff;
+  --serif:"Newsreader",ui-serif,Georgia,"Songti SC",serif;
+  --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"PingFang SC",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+:root:not([data-theme="light"]){@media (prefers-color-scheme:dark){
+  --paper:#111721; --surface:#19212C; --surface-2:#212A36;
+  --ink:#E3E9EF; --ink-soft:#C3CDD7; --dim:#94A2AF; --faint:#7C8A97;
+  --rule:#2B3542; --signal:#54B4C6; --heat:#D98A6A; --on-heat:#111721;
+}}
+:root[data-theme="dark"]{
+  --paper:#111721; --surface:#19212C; --surface-2:#212A36;
+  --ink:#E3E9EF; --ink-soft:#C3CDD7; --dim:#94A2AF; --faint:#7C8A97;
+  --rule:#2B3542; --signal:#54B4C6; --heat:#D98A6A; --on-heat:#111721;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+.layout{max-width:74rem;margin:0 auto;padding:2rem 2rem 3rem;
+ display:grid;grid-template-columns:minmax(0,52rem) minmax(0,14rem);
+ grid-auto-flow:row dense;column-gap:4rem;align-items:start}
+.layout>:not(.outline):not(.page){grid-column:1/-1}
+.outline{grid-column:2}
+.page{min-width:0;grid-column:1}
+.outline{position:sticky;top:2rem;min-width:0;max-height:calc(100dvh - 4rem);
+ overflow:auto;padding-top:.3rem;font-size:.8rem}
+.outline-label{font: .7rem var(--mono);color:var(--dim);letter-spacing:.1em;
+ padding-bottom:.8rem;border-bottom:2px solid var(--ink)}
+.outline a{display:block;padding:.65rem 0;border-bottom:1px solid var(--rule);
+ overflow-wrap:anywhere;color:var(--ink-soft)}
+.outline a:hover{color:var(--signal);background:var(--surface)}
+h2[id],details.fold[id]{scroll-margin-top:1.5rem}
+h2:target{color:var(--signal)}
+@media (max-width:1100px){
+ .layout{display:block;max-width:54rem}
+ .outline{position:static;max-height:none;margin:0 0 1.25rem;
+   padding-bottom:.75rem;border-bottom:1px solid var(--rule)}
+ .outline-label{display:none}
+ .outline nav{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}
+ .outline a{display:inline-block;padding:.25rem 0;border-bottom:0}
+ .outline a[href="#top"]{display:none}
+}
+a{color:var(--signal);text-decoration:none;
+  border-bottom:1px solid color-mix(in srgb,var(--signal) 30%,transparent)}
+a:hover{border-bottom-color:var(--signal)}
+a:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+h3 a.title-link{color:var(--ink);border-bottom:1px solid transparent}
+h3 a.title-link:hover{color:var(--signal);border-bottom-color:color-mix(in srgb,var(--signal) 45%,transparent)}
+.mast{display:flex;flex-wrap:wrap;align-items:flex-end;gap:1rem 2rem;
+ padding-bottom:1.1rem;border-bottom:2px solid var(--ink);margin-bottom:1.1rem}
+.wordmark{font-family:var(--serif);font-weight:600;font-size:2.4rem;
+ line-height:1;letter-spacing:-.02em;margin:0;flex:1 1 16rem}
+.wordmark a{border:0;color:var(--ink)}
+.wordmark em{font-style:italic;font-weight:400;color:var(--signal)}
+.tagline{font-family:var(--mono);font-size:.74rem;color:var(--dim);margin:.5rem 0 0}
+.sweep{font-family:var(--mono);font-size:.74rem;color:var(--dim);
+ font-variant-numeric:tabular-nums;text-align:right}
+h2{font-family:var(--serif);font-size:1.5rem;font-weight:600;
+ margin:1.8rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--rule);
+ text-wrap:balance}
+h3{font-family:var(--serif);font-size:1.18rem;font-weight:500;line-height:1.42;
+ margin:1.25rem 0 .3rem;text-wrap:balance}
+h4{font-family:var(--sans);font-size:.95rem;font-weight:600;margin:1rem 0 .3rem}
+p{margin:0 0 .6rem;color:var(--ink-soft)}
+.tag{font-family:var(--mono);font-size:.72rem;color:var(--dim);
+ margin:0 0 .55rem;font-variant-numeric:tabular-nums;display:flex;flex-wrap:wrap;
+ gap:.2rem .42rem;align-items:center}
+.mode{display:inline-flex;align-items:center;padding:.04rem .38rem;border-radius:2px;
+ border:1px solid var(--rule);background:var(--surface);font-size:.67rem;line-height:1.45;color:var(--ink-soft)}
+.mode.is-listen{color:var(--heat);border-color:color-mix(in srgb,var(--heat) 42%,var(--rule));
+ background:color-mix(in srgb,var(--heat) 8%,var(--surface))}
+.mode.is-read{color:var(--dim);background:var(--surface)}
+.mode.is-chapter{color:var(--signal);border-color:color-mix(in srgb,var(--signal) 35%,var(--rule));
+ background:color-mix(in srgb,var(--signal) 6%,var(--surface))}
+.mode.is-topic{color:var(--ink-soft);border-color:var(--rule);background:var(--surface-2)}
+.mode.is-new{color:var(--signal);border-color:color-mix(in srgb,var(--signal) 42%,var(--rule));
+ background:color-mix(in srgb,var(--signal) 8%,var(--surface));font-weight:600}
+.mode.is-streak{color:var(--heat);border-color:color-mix(in srgb,var(--heat) 45%,var(--rule));
+ background:color-mix(in srgb,var(--heat) 10%,var(--surface));font-weight:600}
+.pick{padding:.1rem 0 .2rem}
+.picks-list{border-top:1px solid var(--rule)}
+.story-row{padding:0;margin:0;border-bottom:1px solid var(--rule)}
+.card-fold>summary{list-style:none;cursor:pointer;padding:.62rem .35rem .58rem .2rem;display:grid;
+ grid-template-columns:1rem minmax(0,1fr);gap:.15rem .5rem;align-items:start;border-radius:3px;
+ transition:background-color .12s ease}
+.card-fold>summary::-webkit-details-marker{display:none}
+.card-fold>summary:hover{background:color-mix(in srgb,var(--signal) 5%,transparent)}
+.card-fold[open]>summary{background:color-mix(in srgb,var(--signal) 4%,var(--surface))}
+.chev{display:inline-flex;align-items:center;justify-content:center;width:1rem;height:1.45rem;
+ font-family:var(--mono);font-size:1rem;line-height:1;color:var(--faint);
+ transition:transform .14s ease,color .14s ease;user-select:none}
+.card-fold>summary:hover .chev,.paper-fold>summary:hover .chev{color:var(--signal)}
+.card-fold[open]>summary .chev,.paper-fold[open]>summary .chev{transform:rotate(90deg);color:var(--signal)}
+.card-main{min-width:0}
+.row-headline{margin:0 0 .24rem;font-size:.98rem;line-height:1.48;color:var(--ink);font-weight:500}
+.row-sub{display:flex;flex-wrap:wrap;align-items:baseline;gap:.18rem .42rem;font-family:var(--mono);
+ font-size:.71rem;color:var(--dim);font-variant-numeric:tabular-nums}
+.row-sub h3{margin:0;font-family:var(--sans);font-size:.78rem;font-weight:400;line-height:1.4;color:var(--dim)}
+.row-sub h3 a.title-link{color:var(--dim);border-bottom:1px dotted color-mix(in srgb,var(--dim) 40%,transparent)}
+.row-sub h3 a.title-link:hover{color:var(--signal);border-bottom-color:var(--signal)}
+.rel-hint{color:var(--faint);font-size:.68rem}
+.card-body{padding:.6rem .95rem .8rem 1.7rem;border-top:1px dashed var(--rule);background:var(--surface)}
+.card-why{margin:0 0 .6rem;padding:.38rem .65rem;border-left:2px solid var(--signal);
+ background:color-mix(in srgb,var(--signal) 5%,var(--paper));font-size:.87rem;color:var(--ink)}
+.card-body .src{margin:.4rem 0 0}
+.related-list{list-style:none;margin:.6rem 0 0;padding:.5rem 0 0;border-top:1px dashed var(--rule)}
+.related-list li{display:flex;flex-wrap:wrap;gap:.2rem .5rem;align-items:baseline;font-size:.81rem;margin:.25rem 0;color:var(--dim)}
+.rel-src{font-family:var(--mono);font-size:.67rem;color:var(--faint);white-space:nowrap}
+.rel-heat{font-family:var(--mono);font-size:.65rem;color:var(--faint);margin-left:auto}
+.paper-list{border-top:1px solid var(--rule);margin:.5rem 0 1.2rem}
+.paper-row{padding:0;margin:0;border-bottom:1px solid var(--rule)}
+.paper-fold>summary{list-style:none;cursor:pointer;padding:.58rem .3rem .54rem .2rem;display:grid;
+ grid-template-columns:1rem minmax(0,1fr);gap:.15rem .5rem;align-items:start;border-radius:3px}
+.paper-fold>summary::-webkit-details-marker{display:none}
+.paper-fold>summary:hover{background:color-mix(in srgb,var(--signal) 5%,transparent)}
+.paper-fold[open]>summary{background:color-mix(in srgb,var(--signal) 4%,var(--surface))}
+.paper-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .5rem;margin-bottom:.2rem}
+.paper-top h3{margin:0;font-family:var(--sans);font-size:.91rem;font-weight:600;line-height:1.4}
+.paper-takeaway{margin:0;font-size:.86rem;line-height:1.5;color:var(--ink-soft)}
+.brief-list{list-style:none;padding:0;margin:.4rem 0 1.2rem;border-top:1px solid var(--rule)}
+.brief-list li{display:flex;flex-wrap:wrap;gap:.2rem .6rem;align-items:baseline;padding:.44rem .15rem;
+ margin:0;border-bottom:1px solid var(--rule);font-size:.87rem;line-height:1.5}
+.brief-src{font-family:var(--mono);font-size:.7rem;color:var(--faint);white-space:nowrap}
+.brief-text{flex:1 1 20rem;color:var(--ink-soft);min-width:0}
+.brief-date{font-family:var(--mono);font-size:.67rem;color:var(--faint);margin-left:auto;white-space:nowrap}
+.repo-list{list-style:none;padding:0;margin:.4rem 0 1.2rem;border-top:1px solid var(--rule)}
+.repo-list li{padding:.55rem .2rem;margin:0;border-bottom:1px solid var(--rule);font-size:.88rem;line-height:1.5}
+.repo-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.28rem .5rem;margin-bottom:.15rem}
+.repo-name{font-family:var(--mono);font-size:.9rem;font-weight:600;color:var(--ink)}
+.repo-what{color:var(--ink-soft)}
+.repo-hl{margin:.15rem 0 0;font-size:.82rem;color:var(--dim)}
+.prod-track{margin:1rem 0 .35rem;display:flex;align-items:baseline;gap:.55rem}
+.track-stat{font-family:var(--mono);font-size:.68rem;font-weight:400;color:var(--faint)}
+.trend-table{list-style:none;padding:0;margin:.25rem 0 1.1rem;border-top:1px solid var(--rule)}
+.trend-table li{display:grid;grid-template-columns:minmax(9rem,13.5rem) minmax(0,1fr);gap:.25rem .85rem;
+ align-items:baseline;padding:.44rem .2rem;margin:0;border-bottom:1px solid var(--rule);font-size:.86rem;line-height:1.5}
+.trend-table .t-name{font-weight:600;color:var(--ink);min-width:0;display:flex;flex-wrap:wrap;gap:.25rem .35rem;align-items:baseline}
+.trend-table .t-desc{color:var(--ink-soft);min-width:0}
+.omitted-note{font-family:var(--mono);font-size:.76rem;color:var(--dim);margin:.5rem 0 1rem}
+.talk-sec{padding-bottom:.4rem}
+.week-menu{position:relative;display:inline-block}
+.week-menu>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+ padding:.24rem .55rem;margin:-.06rem 0;border-radius:3px;color:var(--signal);
+ border:1px solid color-mix(in srgb,var(--signal) 28%,var(--rule));background:transparent;
+ user-select:none;transition:background-color .12s ease,border-color .12s ease,color .12s ease}
+.week-menu>summary::-webkit-details-marker{display:none}
+.week-menu>summary::after{content:"▾";font-size:.68rem;line-height:1;transition:transform .16s ease}
+.week-menu>summary:hover{background:color-mix(in srgb,var(--signal) 8%,var(--surface));border-color:var(--signal)}
+.week-menu>summary:active{background:color-mix(in srgb,var(--signal) 15%,var(--surface))}
+.week-menu[open]>summary{background:color-mix(in srgb,var(--signal) 12%,var(--surface));border-color:var(--signal);color:var(--ink)}
+.week-menu[open]>summary::after{transform:rotate(180deg)}
+.week-menu-pop{position:absolute;top:calc(100% + .38rem);left:0;z-index:40;min-width:15.5rem;
+ max-height:26rem;overflow:auto;list-style:none;margin:0;padding:.3rem 0;
+ background:var(--surface);border:1px solid var(--rule);border-radius:4px;
+ box-shadow:0 8px 24px color-mix(in srgb,var(--ink) 14%,transparent)}
+.week-menu-pop li{display:flex;align-items:stretch;padding:0;margin:0;
+ border-bottom:1px solid color-mix(in srgb,var(--rule) 55%,transparent);font-size:.74rem}
+.week-menu-pop li:last-child{border-bottom:0}
+.week-menu-pop a{border:0;text-decoration:none}
+.week-menu-pop .wk-main{flex:1;display:flex;align-items:baseline;justify-content:space-between;gap:.65rem;
+ padding:.48rem .75rem;color:var(--ink);transition:background-color .1s ease,color .1s ease}
+.week-menu-pop .wk-main:hover{background:color-mix(in srgb,var(--signal) 9%,var(--surface));color:var(--signal)}
+.week-menu-pop .wk-main:active{background:color-mix(in srgb,var(--signal) 16%,var(--surface))}
+.week-menu-pop .wk{font-weight:500}
+.week-menu-pop .n{color:var(--faint);font-size:.66rem;font-variant-numeric:tabular-nums}
+.week-menu-pop .alt{display:flex;align-items:center;padding:.48rem .68rem;color:var(--dim);font-size:.68rem;
+ border-left:1px solid color-mix(in srgb,var(--rule) 55%,transparent);transition:background-color .1s ease,color .1s ease}
+.week-menu-pop .alt:hover{background:color-mix(in srgb,var(--signal) 9%,var(--surface));color:var(--signal)}
+.week-menu-pop .alt:active{background:color-mix(in srgb,var(--signal) 16%,var(--surface))}
+.tab-radio{position:absolute;opacity:0;pointer-events:none}
+.tab-bar{display:flex;flex-wrap:wrap;gap:.25rem 1.4rem;margin:.1rem 0 1.25rem;
+ border-bottom:1px solid var(--rule);font-family:var(--sans);font-size:.9rem}
+.tab-btn{cursor:pointer;display:inline-flex;align-items:baseline;gap:.35rem;
+ padding:.5rem .1rem .58rem;margin-bottom:-1px;color:var(--dim);font-weight:500;
+ border-bottom:2px solid transparent;user-select:none;transition:color .12s ease,border-color .12s ease}
+.tab-btn:hover{color:var(--ink)}
+.tab-btn .cnt{font-family:var(--mono);font-size:.68rem;color:var(--faint);font-variant-numeric:tabular-nums}
+.tab-panel{display:none}
+#tab-front:checked ~ .tab-bar label[for="tab-front"],
+#tab-radar:checked ~ .tab-bar label[for="tab-radar"],
+#tab-papers:checked ~ .tab-bar label[for="tab-papers"]{color:var(--ink);border-bottom-color:var(--signal);font-weight:600}
+#tab-front:checked ~ .tab-bar label[for="tab-front"] .cnt,
+#tab-radar:checked ~ .tab-bar label[for="tab-radar"] .cnt,
+#tab-papers:checked ~ .tab-bar label[for="tab-papers"] .cnt{color:var(--signal)}
+#tab-front:checked ~ .tab-panel[data-tab="front"],
+#tab-radar:checked ~ .tab-panel[data-tab="radar"],
+#tab-papers:checked ~ .tab-panel[data-tab="papers"]{display:block}
+.layout:has(#tab-front:checked) .outline a[data-tab]:not([data-tab="front"]),
+.layout:has(#tab-radar:checked) .outline a[data-tab]:not([data-tab="radar"]),
+.layout:has(#tab-papers:checked) .outline a[data-tab]:not([data-tab="papers"]){display:none}
+.tier-note{font-family:var(--mono);font-size:.76rem;color:var(--dim);margin:1.6rem 0 .4rem;
+ padding-top:.85rem;border-top:1px dashed var(--rule)}
+.papers-sec:has(.f-p-ch:checked) .paper-row{display:none}
+.papers-sec:has(#p-ch-0:checked) .paper-row[data-pch="0"],
+.papers-sec:has(#p-ch-1:checked) .paper-row[data-pch="1"],
+.papers-sec:has(#p-ch-2:checked) .paper-row[data-pch="2"],
+.papers-sec:has(#p-ch-3:checked) .paper-row[data-pch="3"]{display:block}
+.papers-sec:has(.f-p-tag:checked) .paper-row{display:none}
+.papers-sec:has(#p-tag-0:checked) .paper-row[data-ptag="0"],
+.papers-sec:has(#p-tag-1:checked) .paper-row[data-ptag="1"],
+.papers-sec:has(#p-tag-2:checked) .paper-row[data-ptag="2"],
+.papers-sec:has(#p-tag-3:checked) .paper-row[data-ptag="3"],
+.papers-sec:has(#p-tag-4:checked) .paper-row[data-ptag="4"],
+.papers-sec:has(#p-tag-5:checked) .paper-row[data-ptag="5"],
+.papers-sec:has(#p-tag-6:checked) .paper-row[data-ptag="6"],
+.papers-sec:has(#p-tag-7:checked) .paper-row[data-ptag="7"]{display:block}
+.runs-table{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.78rem;margin:1rem 0 2rem;display:table}
+.runs-table th,.runs-table td{text-align:left;padding:.52rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.runs-table th{color:var(--dim);font-weight:500;border-bottom:2px solid var(--rule)}
+.runs-table .bad{color:var(--heat)}
+.runs-table .ok{color:var(--signal)}
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .42rem;margin:.2rem 0 .95rem;
+ font-family:var(--mono);font-size:.72rem}
+.filter-bar input{position:absolute;opacity:0;pointer-events:none}
+.filter-bar .filter-k{color:var(--faint);font-size:.68rem;margin-right:.1rem}
+.filter-bar .filter-sep{color:var(--rule);margin:0 .15rem}
+.filter-bar label{cursor:pointer;display:inline-flex;align-items:center;gap:.24rem;
+ padding:.14rem .48rem;border:1px solid var(--rule);border-radius:3px;
+ color:var(--dim);background:transparent;user-select:none}
+.filter-bar label:hover{border-color:var(--signal);color:var(--ink)}
+.filter-bar .cnt{color:var(--faint);font-size:.65rem;font-variant-numeric:tabular-nums}
+.filter-bar input:checked+label{border-color:var(--signal);color:var(--signal);
+ background:color-mix(in srgb,var(--signal) 10%,var(--surface));font-weight:500}
+.filter-bar input:checked+label .cnt{color:var(--signal)}
+.filter-bar input:focus-visible+label{outline:2px solid var(--signal);outline-offset:2px}
+.filter-reset{display:none;appearance:none;border:0;background:none;padding:.14rem .3rem;
+ font:inherit;font-size:.68rem;color:var(--faint);cursor:pointer;
+ border-bottom:1px dotted var(--rule)}
+.filter-reset:hover{color:var(--heat);border-bottom-color:var(--heat)}
+.filter-bar:has(input:checked) .filter-reset{display:inline-block}
+.page:has(.f-ch:checked) .picks-list .pick,
+.page:has(.f-ch:checked) .papers-sec .paper-row{display:none}
+.page:has(#f-ch-0:checked) .picks-list .pick[data-ch="0"],
+.page:has(#f-ch-1:checked) .picks-list .pick[data-ch="1"],
+.page:has(#f-ch-2:checked) .picks-list .pick[data-ch="2"],
+.page:has(#f-ch-3:checked) .picks-list .pick[data-ch="3"],
+.page:has(#f-ch-4:checked) .picks-list .pick[data-ch="4"],
+.page:has(#f-ch-5:checked) .picks-list .pick[data-ch="5"],
+.page:has(#f-ch-6:checked) .picks-list .pick[data-ch="6"],
+.page:has(#f-ch-7:checked) .picks-list .pick[data-ch="7"],
+.page:has(#f-ch-0:checked) .papers-sec .paper-row[data-ch="0"],
+.page:has(#f-ch-1:checked) .papers-sec .paper-row[data-ch="1"],
+.page:has(#f-ch-2:checked) .papers-sec .paper-row[data-ch="2"],
+.page:has(#f-ch-3:checked) .papers-sec .paper-row[data-ch="3"],
+.page:has(#f-ch-4:checked) .papers-sec .paper-row[data-ch="4"],
+.page:has(#f-ch-5:checked) .papers-sec .paper-row[data-ch="5"],
+.page:has(#f-ch-6:checked) .papers-sec .paper-row[data-ch="6"],
+.page:has(#f-ch-7:checked) .papers-sec .paper-row[data-ch="7"]{display:block}
+.page:has(#f-multi:checked) .picks-list .pick:not([data-multi="1"]){display:none}
+.page:has(#f-consume-listen:checked):not(:has(#f-consume-read:checked)) .pick:not([data-consume="listen"]),
+.page:has(#f-consume-read:checked):not(:has(#f-consume-listen:checked)) .pick:not([data-consume="read"]){display:none}
+.page:has(#f-consume-listen:checked):not(:has(#f-consume-read:checked)) .papers-sec:not(:has(.pick[data-consume="listen"])),
+.page:has(#f-consume-read:checked):not(:has(#f-consume-listen:checked)) .papers-sec:not(:has(.pick[data-consume="read"])){display:none}
+.page:has(.f-cand-kind:checked) .cand-sec{display:none}
+.page:has(#cand-kind-direct:checked) .cand-sec[data-kind="direct"],
+.page:has(#cand-kind-digest:checked) .cand-sec[data-kind="digest"],
+.page:has(#cand-kind-papers:checked) .cand-sec[data-kind="papers"],
+.page:has(#cand-kind-capture:checked) .cand-sec[data-kind="capture"]{display:block}
+.page:has(.f-cand-ch:checked) .cand li{display:none}
+.page:has(#cand-ch-0:checked) .cand li[data-ch="0"],
+.page:has(#cand-ch-1:checked) .cand li[data-ch="1"],
+.page:has(#cand-ch-2:checked) .cand li[data-ch="2"],
+.page:has(#cand-ch-3:checked) .cand li[data-ch="3"],
+.page:has(#cand-ch-4:checked) .cand li[data-ch="4"],
+.page:has(#cand-ch-5:checked) .cand li[data-ch="5"]{display:flex}
+.page:has(.f-cand-st:checked):not(:has(#cand-picked:checked)) .cand li[data-status="picked"],
+.page:has(.f-cand-st:checked):not(:has(#cand-roundup:checked)) .cand li[data-status="roundup"],
+.page:has(.f-cand-st:checked):not(:has(#cand-rest:checked)) .cand li[data-status="rest"]{display:none}
+.page:has(.f-cand-st:checked,.f-cand-ch:checked) .cand-sec:not(:has(li:not([style]))){/* structural fallback */}
+blockquote{margin:0 0 .75rem;padding:.35rem 0;
+ border-top:1px solid var(--rule);color:var(--dim);font-size:.9rem}
+blockquote p{margin:0;color:inherit}
+ul{padding-left:1.1rem;margin:0 0 1rem}
+li{margin:.3rem 0;color:var(--ink-soft)}
+.src{font-family:var(--mono);font-size:.78rem;word-break:break-all;margin:0 0 .85rem;color:var(--dim)}
+.index{list-style:none;padding:0;margin:1.5rem 0 0}
+.index li{display:flex;gap:1rem;align-items:baseline;padding:.7rem 0;
+ border-bottom:1px solid var(--rule)}
+.index .wk{font-family:var(--mono);font-size:.82rem;color:var(--dim);
+ white-space:nowrap;font-variant-numeric:tabular-nums}
+.index .n{font-family:var(--mono);font-size:.74rem;color:var(--faint);
+ margin-left:auto;white-space:nowrap}
+.index .alt{font-family:var(--mono);font-size:.7rem;white-space:nowrap}
+hr{border:0;border-top:1px solid var(--rule);margin:2rem 0}
+.health b{color:var(--heat);font-weight:600}
+.foot{margin-top:3.5rem;padding-top:1.1rem;border-top:2px solid var(--ink);
+ font-family:var(--mono);font-size:.72rem;color:var(--faint);line-height:1.8}
+b.item{font-weight:600;color:var(--ink)}
+sup.score{font-family:var(--mono);font-size:.62rem;color:var(--faint);
+ vertical-align:super;line-height:0;margin-left:.15em;cursor:help;
+ border-bottom:1px dotted var(--rule);font-variant-numeric:tabular-nums;
+ position:relative}
+sup.score:hover,sup.score:focus{color:var(--signal);border-bottom-color:var(--signal)}
+sup.score:hover::after,sup.score:focus::after{
+ content:attr(data-tip);position:absolute;bottom:1.7em;left:50%;
+ transform:translateX(-50%);background:var(--ink);color:var(--paper);
+ padding:.3rem .55rem;border-radius:3px;font-size:.7rem;line-height:1.3;
+ white-space:nowrap;z-index:20;pointer-events:none;font-weight:400;
+ box-shadow:0 2px 8px color-mix(in srgb,var(--ink) 18%,transparent)}
+b.kicker{font-family:var(--mono);font-size:.74rem;font-weight:500;
+ color:var(--dim);letter-spacing:.02em}
+b.hl{font-weight:600;color:var(--ink);
+ background:linear-gradient(to top,
+   color-mix(in srgb,var(--signal) 22%,transparent) 0,
+   color-mix(in srgb,var(--signal) 22%,transparent) .42em,
+   transparent .42em);
+ padding:0 .1em}
+.preview-flag{grid-column:1/-1;
+ background:var(--heat);color:var(--on-heat);font-family:var(--mono);
+ font-size:.72rem;padding:.5rem .9rem;margin:0 0 1.5rem;border-radius:3px}
+.preview-flag a{color:var(--on-heat);border-bottom-color:color-mix(in srgb,var(--on-heat) 50%,transparent)}
+.nav{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;margin:0 0 1rem;
+ font-family:var(--mono);font-size:.76rem}
+.nav a{padding:.3rem 0}
+.nav [aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
+@media (min-width:1101px){
+  .cols2{column-count:2;column-gap:2.2rem}
+  .cols2>li{break-inside:avoid}
+}
+details.fold{margin:0 0 1.5rem}
+details.fold>summary{cursor:pointer;list-style:none;padding:.55rem .8rem;
+ border:1px solid var(--rule);border-radius:3px;background:var(--surface);
+ font-family:var(--mono);font-size:.78rem;color:var(--ink-soft)}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary::before{content:"▸ ";color:var(--faint)}
+details.fold[open]>summary::before{content:"▾ "}
+details.fold>summary:hover{border-color:var(--signal);color:var(--signal)}
+details.fold[open]>summary{margin-bottom:1rem}
+.cand{list-style:none;padding:0;margin:.8rem 0 2.2rem}
+.cand li{display:flex;gap:.4rem 1rem;align-items:baseline;flex-wrap:wrap;
+ padding:.55rem 0;border-bottom:1px solid var(--rule)}
+.cand li>a{flex:1 1 20rem;min-width:0;border-bottom:0;text-decoration:underline;
+ text-decoration-color:color-mix(in srgb,var(--signal) 30%,transparent);text-underline-offset:3px}
+.cand li>a:hover{text-decoration-color:var(--signal)}
+.cand .meta{display:flex;gap:.7rem;align-items:baseline;margin-left:auto;
+ font-family:var(--mono);font-size:.68rem;color:var(--faint);
+ white-space:nowrap;font-variant-numeric:tabular-nums}
+.cand .who{color:var(--dim);max-width:11rem;overflow:hidden;
+ text-overflow:ellipsis}
+.cand .got{color:var(--signal);border:1px solid var(--signal);
+ border-radius:2px;padding:0 .3rem;font-size:.62rem}
+.cand .got.rough{color:var(--dim);border-color:var(--rule)}
+.srcs{list-style:none;padding:0;margin:1rem 0 2.4rem;display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:.75rem}
+.srcbox{border:1px solid var(--rule);border-radius:3px;padding:.9rem 1rem;
+ background:var(--surface)}
+.srcbox.is-off{opacity:.62}
+.srchead{display:flex;gap:.5rem;align-items:baseline;flex-wrap:wrap}
+.srcbox h3{font-family:var(--sans);font-size:.98rem;font-weight:600;
+ margin:0;line-height:1.4}
+.chips{display:flex;gap:.3rem;flex-wrap:wrap;margin-left:auto}
+.chip{font-family:var(--mono);font-size:.64rem;white-space:nowrap;
+ padding:.1rem .38rem;border:1px solid var(--rule);border-radius:2px;
+ color:var(--ink-soft);background:var(--paper)}
+.chip.dim,.kind-tag{color:var(--faint)}
+.kind-tag{font-family:var(--mono);font-size:.64rem;white-space:nowrap;padding:.06rem .32rem;border:1px solid var(--rule);border-radius:2px;background:var(--surface)}
+.chip.off{color:var(--heat);border-color:var(--heat)}
+.sid{font-family:var(--mono);font-size:.68rem;color:var(--faint);
+ margin:.15rem 0 .5rem}
+.srcbox .row{display:flex;gap:.5rem;align-items:baseline;
+ font-size:.76rem;line-height:1.6;margin-top:.15rem}
+.srcbox .row>.chip{flex-shrink:0}
+.srcbox .k{font-family:var(--mono);font-size:.66rem;color:var(--faint);
+ flex:0 0 2.2rem;white-space:nowrap}
+.srcbox .row a,.srcbox code{font-family:var(--mono);font-size:.72rem;
+ overflow-wrap:anywhere;min-width:0}
+.srcbox code{color:var(--ink-soft)}
+.srcbox .why{color:var(--dim);font-size:.74rem}
+h2 .n{font-family:var(--mono);font-size:.7rem;color:var(--faint);
+ margin-left:.55rem;font-weight:400}
+@media (max-width:760px){
+  .layout{padding:1.15rem 1.05rem 2.5rem}
+  .wordmark{font-size:1.85rem}
+  .mast{gap:.45rem 1rem;align-items:flex-start;padding-bottom:.9rem;margin-bottom:.9rem}
+  .sweep{text-align:left}
+  .nav{margin:0 0 .65rem}
+  h2{font-size:1.28rem;margin:1.55rem 0 .6rem}
+  h3{font-size:1.08rem;margin:1.05rem 0 .25rem}
+  body{font-size:16px;line-height:1.7}
+  .filter-bar{gap:.32rem .38rem;margin-bottom:.95rem}
+  .filter-bar label{min-height:30px;padding:.18rem .5rem}
+  .index li{flex-wrap:wrap;gap:.2rem .7rem;padding:.6rem 0}
+  .index .n{margin-left:0}
+  .index a{padding:.15rem 0}
+  .src{display:flex;gap:.4em;align-items:baseline;font-size:.82rem;margin-bottom:.85rem}
+  .src a{display:inline-block;min-height:34px;padding:.35rem 0;flex:1;min-width:0;overflow-wrap:anywhere}
+  .srcbox .row a{display:block;flex:1;padding:.55rem 0}
+  .srcs{gap:.7rem}
+  .cand li{gap:.22rem .6rem;padding:.48rem 0}
+  .cand li>a{flex-basis:100%;display:block;min-height:34px;padding:.2rem 0;line-height:1.45}
+  .cand .meta{max-width:100%;flex-wrap:wrap;gap:.25rem .55rem;margin-left:0}
+  .cand .who{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  .nav a{min-height:36px;display:inline-flex;align-items:center}
+  .card-body{padding:.55rem .65rem .7rem 1rem}
+  .trend-table li{grid-template-columns:1fr;gap:.15rem}
+  sup.score:hover::after,sup.score:focus::after{
+    position:fixed;left:1.05rem;right:1.05rem;bottom:1rem;
+    transform:none;white-space:normal;width:auto}
+}
+h1,h2,h3,h4,p,li,blockquote,.sweep,.tagline,.sid{overflow-wrap:anywhere;word-break:normal}
+.src{overflow-wrap:anywhere}
+pre,table{max-width:100%;overflow-x:auto;display:block}
+img{max-width:100%;height:auto}
+.mast>*,.srcbox,.srcbox .row>*{min-width:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body><div class="layout">
+<header class="mast"><h1 class="wordmark"><a href="./">资讯周报</a> <em>2026-W49</em></h1><div class="sweep">436 条抓取 · 精选 151 候选 · 讨论 42 · 论文 187 候选</div></header>
+<nav class="nav"><a href="./" aria-current="page">本期</a><a href="./2026-W49.roundup.html">本期兜底</a><a href="./2026-W49.candidates.html">本期候选</a><a href="./sources.html">资讯源</a><details class="week-menu"><summary>往期 (11)</summary><ul class="week-menu-pop"><li><a class="wk-main" href="./2026-W48.html"><span class="wk">2026-W48</span><span class="n">567 条</span></a><a class="alt" href="./2026-W48.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W47.html"><span class="wk">2026-W47</span><span class="n">661 条</span></a><a class="alt" href="./2026-W47.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W46.html"><span class="wk">2026-W46</span><span class="n">427 条</span></a><a class="alt" href="./2026-W46.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W45.html"><span class="wk">2026-W45</span><span class="n">462 条</span></a><a class="alt" href="./2026-W45.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W44.html"><span class="wk">2026-W44</span><span class="n">554 条</span></a><a class="alt" href="./2026-W44.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W43.html"><span class="wk">2026-W43</span><span class="n">537 条</span></a><a class="alt" href="./2026-W43.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W42.html"><span class="wk">2026-W42</span><span class="n">556 条</span></a><a class="alt" href="./2026-W42.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W41.html"><span class="wk">2026-W41</span><span class="n">585 条</span></a><a class="alt" href="./2026-W41.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W40.html"><span class="wk">2026-W40</span><span class="n">675 条</span></a><a class="alt" href="./2026-W40.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W39.html"><span class="wk">2026-W39</span><span class="n">417 条</span></a><a class="alt" href="./2026-W39.candidates.html">候选</a></li><li><a class="wk-main" href="./2026-W38.html"><span class="wk">2026-W38</span><span class="n">515 条</span></a><a class="alt" href="./2026-W38.candidates.html">候选</a></li></ul></details></nav><aside class="outline" aria-label="章节目录"><div class="outline-label">本页目录</div><nav aria-label="章节跳转"><a href="#section-1" data-tab="front">社区在聊什么</a><a href="#section-2" data-tab="front">值得读的</a><a href="#section-3" data-tab="radar">业内简讯 · 5</a><a href="#section-4" data-tab="radar">开源项目与工具 · 2</a><a href="#section-5" data-tab="radar">新产品与发版 · 14</a><a href="#section-6" data-tab="papers">论文 · 18</a><a href="#top">↑ 回到页首</a></nav></aside><main class="page" id="top">
+<input type="radio" name="issue-tab" id="tab-front" class="tab-radio" checked>
+<input type="radio" name="issue-tab" id="tab-radar" class="tab-radio">
+<input type="radio" name="issue-tab" id="tab-papers" class="tab-radio">
+<div class="tab-bar" role="tablist" aria-label="内容分区"><label class="tab-btn" for="tab-front" role="tab">头版精读 <span class="cnt">10</span></label><label class="tab-btn" for="tab-radar" role="tab">雷达快讯 <span class="cnt">21</span></label><label class="tab-btn" for="tab-papers" role="tab">论文 <span class="cnt">18</span></label></div>
+<div class="tab-panel" data-tab="front">
+<section class="sec talk-sec"><h2 id="section-1">社区在聊什么</h2>
+<h4>AI 工程 · Prompt 缓存时效与暂停成本</h4>
+<p>社区直接对比了 Claude 的 5 分钟 prompt cache 与 GPT 的 30 分钟缓存，聚焦<b class="hl">停顿带来的成本</b><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 454 · 201 条评论" aria-label="热度 454 · 201 条评论">↑454</sup>。争论点在于：短 TTL 意味着用户暂停思考、查阅资料或切走再回来时，缓存已经失效，需要重新计算前缀，成本大幅上升；而更长 TTL 更友好但也可能占用更多服务端内存。正反方没有提供统一数字，但共识是缓存时效对长时间交互的 token 成本影响被严重低估。</p>
+<h4>AI 工程 · LLM 搜索成本降低 98% 的工程取舍</h4>
+<p>DoorDash 报告在不损失准确率的前提下把 LLM 搜索成本降低 <b class="hl">98%</b><a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 265 · 212 条评论" aria-label="热度 265 · 212 条评论">↑265</sup>，社区争论这到底是靠缓存、结果复用、还是路由降级；评论中很多人要求公开技术细节，因为 98% 的降幅通常意味着作出了准确率与召回率的隐性权衡，而“没损失准确率”缺乏可复现基准。</p>
+<h4>AI 工程 · 1M 上下文窗口与 400k 自动压缩的冲突</h4>
+<p>Claude Code 默认在 400k token 时自动压缩，即使模型支持 1M 窗口<a href="https://www.reddit.com/r/ClaudeCode/comments/1yapctf/why_keep_a_1m_context_window_if_claude_code_now/" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 350 · 154 条评论" aria-label="热度 350 · 154 条评论">↑350</sup>，这引发对<b class="hl">400k 自动压缩</b>默认值的质疑——为什么保留大窗口却提前压缩？同时，另一条高赞讨论指出 LLM 是 stateless 的，context window 并不是连续聊天记忆，而是每次请求重新发送<a href="https://www.reddit.com/r/ClaudeCode/comments/1yazaxg/context_window/" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 310 · 33 条评论" aria-label="热度 310 · 33 条评论">↑310</sup>。共识是：自动压缩是成本与质量的折中，但用户需要更清晰的控制权。</p>
+<h4>AI 工程 · 多 Agent 协作从 orchestrator 到 Swarm</h4>
+<p>在 OpenAI 与 Hugging Face 事件后，多 agent 协作成为热点<a href="https://x.com/_philschmid/status/2127436989637251123" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 1451 · 103 条评论" aria-label="热度 1451 · 103 条评论">↑1451</sup>。讨论焦点是：过去大多数 setup 都是单 orchestrator 调度，而现在 <b class="hl">Agent Swarms</b> 模式主张让多个 agent 平权协商、动态组队，认为这更适合复杂任务，但社区对 swarm 的可观测性、死锁和成本控制存在明显分歧。</p>
+<h4>系统设计 · AI 基础设施的主框架时代正在结束</h4>
+<p>@rauchg 提出云带来的<b class="hl">水平扩展与容错</b>正在取代 AI 的集中式“mainframe”模式<a href="https://x.com/rauchg/status/2127907745345229302" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 1648 · 53 条评论" aria-label="热度 1648 · 53 条评论">↑1648</sup>。讨论集中在：当模型服务从单一大集群转向边缘/分布式推理时，一致性、调度和故障域会怎么变，类比从大型机到云的迁移经验。共识是架构范式正在转变，但迁移路径仍不清晰。</p>
+<h4>系统设计 · 团队分支模型的实践分歧</h4>
+<p>楼主描述了一种将所有开发工作以<b class="hl">developer 分支</b>为源头、PR 全部指向它、master 仅受保护发布的模型<a href="https://www.reddit.com/r/ExperiencedDevs/comments/1ya8wsc/what_does_your_git_flow_look_like/" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 80 · 201 条评论" aria-label="热度 80 · 201 条评论">↑80</sup>。评论中经验开发者争论这是否优于 trunk-based development 或标准 GitFlow；焦点在于长期集成分支是否会积累集成债务，但缺乏统一的规模化证据。</p>
+<h4>精力、注意力与学习系统 · 目标失灵后转向价值观</h4>
+<p>社区争论目标设定是否本身有问题，主张用<b class="hl">价值观</b>替代目标作为行动指南<a href="https://adam.ci/train/goals-do-not-work/" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 535 · 204 条评论" aria-label="热度 535 · 204 条评论">↑535</sup>。反方认为没有可测量目标的价值观过于模糊，正方则引证目标是外在压力、价值观才是内在驱动。分歧在于价值观如何具体落地到日常执行。</p>
+<h4>精力、注意力与学习系统 · 数字极简的平台毒性分档</h4>
+<p>讨论将 Reddit 和 YouTube 与其他平台区分，认为前者更像 90 年代论坛或电视，毒性较低，而 Instagram/Facebook/TikTok 更成瘾<a href="https://www.reddit.com/r/digitalminimalism/comments/1yax4vv/reddit_and_youtube_are_less_poisonous_than/" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 122 · 36 条评论" aria-label="热度 122 · 36 条评论">↑122</sup>。焦点是平台机制的成瘾性差异，共识是<b class="hl">论坛属性</b>和订阅制内容相对更健康，但依然需要控制使用时长。</p>
+<h4>精力、注意力与学习系统 · AI 便利下的 agency 分化</h4>
+<p>@fchollet 连续指出人类智能是最被低估的资源<a href="https://x.com/fchollet/status/2127779451299868892" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 1374 · 151 条评论" aria-label="热度 1374 · 151 条评论">↑1374</sup>，并警告当 AI 无微不至地代劳时，最大的社会分界线将不是阶级而是 <b class="hl">agency</b><a href="https://x.com/fchollet/status/2127844083020509326" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 1321 · 130 条评论" aria-label="热度 1321 · 130 条评论">↑1321</sup>。社区争论点在于：这是否夸大了 AI 让人变懒的风险，还是对数字极简和主动思考的又一次提醒。共识是把“拒绝让 AI 替你思考”作为注意力保护机制。</p>
+<h4>产品品味、商业闭环与人本洞察 · AI 在企业中的单兵体验断层</h4>
+<p>@emollick 指出企业采用 AI 的最大 gap 是<b class="hl">single-player 体验</b>：AI 工具主要是个人使用，但组织建立在团队协作上<a href="https://x.com/emollick/status/2127528579454107995" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 7465 · 317 条评论" aria-label="热度 7465 · 317 条评论">↑7465</sup>。讨论集中在如何把 AI 嵌入团队工作流，而非仅仅提升个人效率；共识是企业 AI 采纳需要组织级接口和共享上下文。</p>
+<h4>产品品味、商业闭环与人本洞察 · 复制者分不清本质特性</h4>
+<p>@paulg 的观点被广泛转发：模仿者分不清哪些特性是 essential，所以总复制一堆无关紧要的东西，这反而成了识别原创者的方式<a href="https://x.com/paulg/status/2127529461818040792" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 7007 · 270 条评论" aria-label="热度 7007 · 270 条评论">↑7007</sup>。讨论焦点是在 AI 时代产品复制加速，如何判断哪些特征是真实差异化，哪些只是惯性复制。</p>
+<h4>产品品味、商业闭环与人本洞察 · 细节工艺没有替代品</h4>
+<p>两个条目都指向同一结论：产品细节需要<b class="hl">打磨细节</b>才能建立壁垒。GTA6 的丰富世界证明“giving a damn and sweating the details”无可替代<a href="https://x.com/poteto/status/2127878696308822509" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 2866 · 93 条评论" aria-label="热度 2866 · 93 条评论">↑2866</sup>，而 AI for UI 的视频播放器细节<a href="https://x.com/emilkowalski/status/2127765095212052777" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 2400 · 98 条评论" aria-label="热度 2400 · 98 条评论">↑2400</sup>展示了具体交互打磨的方法——从播放器按键到布局。社区争论的是在 AI 能生成一切的当下，这种人工细节投入是否还划算，但共识是战术性细节仍决定产品档次。</p>
+<h4>产品品味、商业闭环与人本洞察 · 30 人协作完成 Grok 重写</h4>
+<p>Grok build 团队的 rewrite 几乎全部在一个 multiplayer 项目中由约 <b class="hl">30 人协作</b>完成<a href="https://x.com/poteto/status/2127626859857002670" target="_blank" rel="noopener noreferrer">链接</a><sup class="score" tabindex="0" data-tip="热度 2187 · 113 条评论" aria-label="热度 2187 · 113 条评论">↑2187</sup>。讨论集中于这种多人实时协作工具是否代表了 AI 时代小团队高杠杆的新组织形态，还是仅适合特定团队文化的特例。</p>
+<p>另有 32 条与关注方向无关或未形成实质讨论而被略过。</p>
+<blockquote><p>另有 17 条非关注方向讨论已归入本期候选页。</p></blockquote></section>
+<section class="sec picks-sec"><h2 id="section-2">值得读的</h2>
+<form class="filter-bar" aria-label="精选筛选"><span class="filter-k">筛选</span><input type="checkbox" class="f-ch" id="f-ch-0"><label for="f-ch-0">AI 工程 <span class="cnt">8</span></label><input type="checkbox" class="f-ch" id="f-ch-1"><label for="f-ch-1">系统设计 <span class="cnt">2</span></label><span class="filter-sep">·</span><input type="checkbox" class="f-consume" id="f-consume-listen"><label for="f-consume-listen">通勤可听 <span class="cnt">3</span></label><input type="checkbox" class="f-consume" id="f-consume-read"><label for="f-consume-read">桌前深读 <span class="cnt">25</span></label><button type="reset" class="filter-reset">清除筛选</button></form>
+<div class="picks-list"><article class="pick story-row" data-chapter="ai" data-ch="0" data-consume="read">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">系统提示词每加 5000 token，<b class="hl">每条消息都多付一遍</b></p>
+<div class="row-sub"><h3><a href="https://www.perplexity.ai/hub/blog/prompt-bloat" target="_blank" rel="noopener noreferrer" class="title-link">Prompt bloat: causes, costs, and fixes</a></h3><span>·</span>Perplexity Blog<span>·</span>2026-12-03<span>·</span><span class="mode is-chapter">AI 工程</span><span>·</span><span class="mode is-read">桌前深读</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：把膨胀拆成提示词/harness/上下文/token 四层并给出九条瘦身法，适合做一次存量规则清理</p>
+<p>提示词膨胀指系统提示、指令文件、工具定义与参考文档随时间只增不减，且每次请求都整段重发。文章给了四种分层的定义：提示词膨胀在设置层，harness 膨胀是 agent 框架层（循环、注入的规则、工具与记忆），上下文膨胀在会话内逐轮累积，token 膨胀则是症状而非原因。根因被点得很具体：出错就加一条规则且事后没人删、不同 skill 重复同一条指令被读两遍付两遍、AGENTS.md 或 CLAUDE.md 里放着不产生价值的说明。例如接入 MCP server 时，每个工具都无条件把名称、描述和输入 schema 塞进提示词，任务用不到也照付。修复方向包括合并重复规则、删掉过期规则、按需加载文档与工具，以及让提示词结构对缓存友好。</p>
+<p class="src">→ <a href="https://www.perplexity.ai/hub/blog/prompt-bloat" target="_blank" rel="noopener noreferrer">https://www.perplexity.ai/hub/blog/prompt-bloat</a></p></div>
+</details>
+</article>
+<article class="pick story-row" data-chapter="ai" data-ch="0" data-consume="read">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">用自家 trace 训练小模型，达 Sonnet 水平而<b class="hl">成本 1/30</b></p>
+<div class="row-sub"><h3><a href="https://arize.com/blog/post-training-on-your-own-traces/" target="_blank" rel="noopener noreferrer" class="title-link">Traces are the new oil. Here’s how we refined ours into a model that matches Sonnet at 1/30th the cost.</a></h3><span>·</span>Arize AI<span>·</span>2026-12-02<span>·</span><span class="mode is-chapter">AI 工程</span><span>·</span><span class="mode is-read">桌前深读</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：厂商自述案例，但完整给出 trace 导出、任务构造、用生产评测器判分的流程，可照着评估自家重复步骤</p>
+<p>Arize 拿自家 AI 工程 agent Alyx 最高频的交互——把自然语言转成 trace 查询过滤器——做实验：原来在前沿模型里跑工具循环（提议过滤器、按项目 schema 校验、修订），虽是结构化文本生成却付前沿级价格与延迟。做法是导出 30 天搜索栏轮次的 span，每个训练样本用 span 里记录的完整输入消息、工具、输出逐字重建；每个轮次一个任务，提示词为系统提示加用户请求加该项目列清单，目标为 agent 最终发出的工具调用。判分复用生产里已在跑的同一个评测器。文中还引了一个外部信号：San Francisco Data 三个月做到约 6000 万美元收入，商业模式是收购企业生产 trace 转成训练任务卖给前沿实验室。作者给的三条理由是成本、供应商独立性与不可复制的防御性。</p>
+<p class="src">→ <a href="https://arize.com/blog/post-training-on-your-own-traces/" target="_blank" rel="noopener noreferrer">https://arize.com/blog/post-training-on-your-own-traces/</a></p></div>
+</details>
+</article>
+<article class="pick story-row" data-chapter="ai" data-ch="0" data-consume="read">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">决策模型做 eval 评判，千次成本仅为 Opus 的<b class="hl">约 1/300</b></p>
+<div class="row-sub"><h3><a href="https://arize.com/blog/decision-models-cut-llm-evaluation-costs/" target="_blank" rel="noopener noreferrer" class="title-link">How decision models cut the cost of LLM evaluation</a></h3><span>·</span>Arize AI<span>·</span>2026-12-01<span>·</span><span class="mode is-chapter">AI 工程</span><span>·</span><span class="mode is-read">桌前深读</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：给出「全量便宜判 + 只把失败和低置信度送大模型」的分层评测机制，需能接受无解释的通过/失败结论</p>
+<p>文章区分两类模型：LLM 逐 token 生成开放文本，决策模型对你预先列出的答案打分并归一化成概率，没有生成循环、输出免费。Jev 输入价 0.042 美元每百万 token，单次请求可带最多 64 个问题，便于把多个评判标准打包。Arize 基准里 1000 次评判 Jev 花 0.05 美元、Claude Opus 5 花 14.30 美元，答案返回快约 23 倍。作者给出的工程机制是分层：每个 span 都跑决策评判，只把失败和低置信度的样本升级给 LLM 或人工。适用边界写得很清楚——若你需要知道「为什么不合格」，仍要用 LLM judge。文中引用 EY 调查称 82% 的 AI 投资企业高管担心 token 成本。</p>
+<p class="src">→ <a href="https://arize.com/blog/decision-models-cut-llm-evaluation-costs/" target="_blank" rel="noopener noreferrer">https://arize.com/blog/decision-models-cut-llm-evaluation-costs/</a></p></div>
+</details>
+</article>
+<article class="pick story-row" data-chapter="ai" data-ch="0" data-consume="read">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">多个小模型独立评审叠加，<b class="hl">漏检率按 1−(1−p)^n 收敛</b></p>
+<div class="row-sub"><h3><a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener noreferrer" class="title-link">More agents, fewer blind spots: Inside GitHub Copilot code review</a></h3><span>·</span>GitHub Engineering<span>·</span>2026-11-30<span>·</span><span class="mode is-chapter">AI 工程</span><span>·</span><span class="mode is-read">桌前深读</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：官方博客但给了可复算的概率模型与价格点数据；同模型三次后收益递减，混合模型才补盲区</p>
+<p>单个评审 agent 对某 bug 的检出率设为 60%，独立并行跑两次至少一次命中升到 84%、三次到 94%，代价是成本按倍数增加、延迟取决于最慢的那个。GitHub 用 ReviewBench 测 GPT-6.1 Sol 与 Claude Opus 5.5 的组合：在每 PR 3 美元价位，混用两模型把关键 bug 检出率从 61.3% 提到 66.2%，提升 4.9 个百分点，且混用曲线始终不低于单模型重复跑的曲线。文章也指出同模型重复三次后收益递减，每个模型有训练形成的固定盲区。合并多路发现用两招：投票去重并按阈值压制低票项，以及 agentic aggregation 做去重与假阳性过滤。这是官方发布，属于自家产品能力介绍。</p>
+<p class="src">→ <a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener noreferrer">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</a></p></div>
+</details>
+</article>
+<article class="pick story-row" data-chapter="ai" data-ch="0" data-consume="read">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">系统提示词开头放时间戳破坏缓存，<b class="hl">同会话贵 7.8 倍</b></p>
+<div class="row-sub"><h3><a href="https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/" target="_blank" rel="noopener noreferrer" class="title-link">How to Reduce Token Usage in AI Agents (Measured)</a></h3><span>·</span>OpenRouter<span>·</span>2026-12-01<span>·</span><span class="mode is-chapter">AI 工程</span><span>·</span><span class="mode is-read">桌前深读</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：40 步回放实测六种上下文方案，token 账单与缓存命中可直接照搬，官方自家 API 数据，无外部背书</p>
+<p>OpenRouter 用一个约 260K token、40 步的合成编码会话回放六种上下文设置，每设三 seed，末轮用四个精确答案判分。最贵与最便宜的一次发送 token 完全相同，差别只在系统提示词开头的一行：每次变化的时间戳使前缀不匹配、缓存全失效，成本 0.658 美元对 0.084 美元。第二便宜不是最激进的：每步都裁剪旧工具输出使输入 token 降 60%，但因改写历史消息破坏缓存，成本反升 3.1 倍。最优方案是工具结果进入历史时只截断一次、之后不再编辑，成本 0.054 美元、输入降 36%、95% 仍命中缓存。长会话按块压缩且绝不二次总结压缩结果，最终提示词从 260K 降到 63K；重复总结则准确率跌到 4 题对 1 题。常规步骤用低 reasoning.effort 而非关闭推理。</p>
+<p class="src">→ <a href="https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/" target="_blank" rel="noopener noreferrer">https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/</a></p></div>
+</details>
+</article>
+<article class="pick story-row" data-chapter="ai" data-ch="0" data-consume="read">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">长会话中跨轮计数准确率从 67% 跌到 <b class="hl">27%</b></p>
+<div class="row-sub"><h3><a href="https://openrouter.ai/blog/tutorials/context-rot/" target="_blank" rel="noopener noreferrer" class="title-link">Context Rot: Why Your AI Agent Gets Worse in Long Sessions</a></h3><span>·</span>OpenRouter<span>·</span>2026-12-01<span>·</span><span class="mode is-chapter">AI 工程</span><span>·</span><span class="mode is-read">桌前深读</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：区分单点召回与跨会话统计两类任务，指出 1M 窗口装得下不等于用得好，附可复现的修复对照</p>
+<p>在五个厂家各一款约 1M 窗口模型上跑同一合成编码会话，埋四类事实：票号、多次变更的配置最新值、早期规则、跨会话失败测试计数。查找单点事实、跟踪最新值、遵守早期规则在约 900K token 前保持 100%，但统计三次分散的失败测试从 20K 时的 67% 掉到 80K 的 40%、600K 的 27%。按 token 预算直接丢弃旧轮次的做法在 2M 字符时把准确率从 49/60 打到 9/60，还编造出会话中不存在的票号 SEC-8492。分块压缩加摘要把 2M 字符准确率提到 54/60，平均提示词从 605K 降到 112K token，单次请求成本从 0.224 降到 0.041 美元。结论是窗口容量与使用质量是两件事，压缩优于截断。</p>
+<p class="src">→ <a href="https://openrouter.ai/blog/tutorials/context-rot/" target="_blank" rel="noopener noreferrer">https://openrouter.ai/blog/tutorials/context-rot/</a></p></div>
+</details>
+</article>
+<article class="pick story-row" data-chapter="ai" data-ch="0" data-consume="listen">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">Agent swarm 由<b class="hl">四部件</b>构成：协调器、隔离 worker、共享留言板、独立校验者</p>
+<div class="row-sub"><h3><a href="https://x.com/_philschmid/status/2127436989637251123" target="_blank" rel="noopener noreferrer" class="title-link">@_philschmid: What Are Agent Swarms?</a></h3><span>·</span>X · 技术与产品构建者（radar-build）<span>·</span>2026-11-30<span>·</span><span class="mode is-chapter">AI 工程</span><span>·</span><span class="mode is-listen">通勤可听</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：只是一条 X 文章摘要，材料仅有结构清单，缺少实测数据与失败模式，只能作为概念索引</p>
+<p>该材料仅为一条 X 文章的引介，正文未包含。可提取的要点是：此前多数多 agent 设置是一个 orchestrator 把固定子任务分给 sub-agent；swarm 则是多个 agent 围绕同一目标并行工作、通过共享留言板协作。作者称其主要有四个组成部分：协调器或队列、相互隔离的 worker、共享留言板、独立的校验者。文中以「OpenAI 与 Hugging Face 事件」作为多 agent 协作升温的背景，但材料未交代该事件细节，也未给出任何评测数字、成本对比或失败案例。因此除这四部件清单外，其余判断在本文材料中依据不足。</p>
+<p class="src">→ <a href="https://x.com/_philschmid/status/2127436989637251123" target="_blank" rel="noopener noreferrer">https://x.com/_philschmid/status/2127436989637251123</a></p></div>
+</details>
+</article>
+<article class="pick story-row" data-chapter="ai" data-ch="0" data-consume="read">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">把打标调用换到决策模型，工单标注成本<b class="hl">降 98%</b></p>
+<div class="row-sub"><h3><a href="https://www.firecrawl.dev/blog/reduce-ai-agent-costs-decision-model" target="_blank" rel="noopener noreferrer" class="title-link">How to Reduce AI Agent Costs 53x with a Decision Model</a></h3><span>·</span>Firecrawl<span>·</span>2026-11-30<span>·</span><span class="mode is-chapter">AI 工程</span><span>·</span><span class="mode is-read">桌前深读</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：小模型不给解释、只能从给定选项中挑，适合高频固定选择；需外部数据源支撑，文中案例多为厂商自述</p>
+<p>决策模型不生成文本，而是对给定状态和一组类型化问题（是/否、打分、多选、图像框）返回每个选项的概率，输出 token 免费，因此单次调用成本可低到零点几美分。文中引亚马逊案例：把工单打标从 Claude Sonnet 4.6 迁到 Strands Decider，单票成本从 0.0222 美元降到约 0.0005 美元。Arize 另测算 1000 次评判用 Jev 花 0.05 美元、用 Claude Opus 5 花 14.30 美元，约 300 倍差、快约 23 倍。作者用它搭了一个销售线索打标器：从 Firecrawl Alexandria 拉 111 人，再让 Jev 判断是否决策者、打 0-3 适配分并给下一步。取舍明确：需要解释、需要检索或开放式推理的场景仍应留给前沿模型。</p>
+<p class="src">→ <a href="https://www.firecrawl.dev/blog/reduce-ai-agent-costs-decision-model" target="_blank" rel="noopener noreferrer">https://www.firecrawl.dev/blog/reduce-ai-agent-costs-decision-model</a></p></div>
+</details>
+</article>
+<article class="pick story-row" data-chapter="sysdesign" data-ch="1" data-consume="read">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">把长任务交给<b class="hl">持久化工作流</b>，进程崩溃后仍能续跑</p>
+<div class="row-sub"><h3><a href="https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond" target="_blank" rel="noopener noreferrer" class="title-link">Workflows and Durable Execution: Beyond Request-Response</a></h3><span>·</span>ByteByteGo<span>·</span>2026-12-03<span>·</span><span class="mode is-chapter">系统设计</span><span>·</span><span class="mode is-read">桌前深读</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：给出长时流程的状态机、崩溃恢复、去重与人在环路的通用骨架，与 AI 无关也适用</p>
+<p>文章先立起基本对照：大多数应用是请求—响应模式，工作很快结束；但导出大文件、开通客户账号等流程跨越多个服务、耗时数分钟，必须在原始 HTTP 连接关闭或处理它的服务器重启之后继续推进。材料给出的章节骨架覆盖：常见做法、最简单的 workflow、用状态机降低复杂度、崩溃后如何继续、如何处理重复执行、恢复机制如何运作、人在流程中的角色，以及编排（orchestration）与协同（choreography）的取舍。摘要未展开各节的具体机制与实现细节，若要落地需要回到原文核对状态持久化方式与幂等去重的具体设计。</p>
+<p class="src">→ <a href="https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond" target="_blank" rel="noopener noreferrer">https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond</a></p></div>
+</details>
+</article>
+<article class="pick story-row" data-chapter="sysdesign" data-ch="1" data-consume="listen">
+<details class="card-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<p class="row-headline">自主 AI 攻击者两周内峰值 <b class="hl">13 分钟 4.8 万次请求</b></p>
+<div class="row-sub"><h3><a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker" target="_blank" rel="noopener noreferrer" class="title-link">How Perplexity defended against an autonomous AI attacker</a></h3><span>·</span>Perplexity Blog<span>·</span>2026-12-02<span>·</span><span class="mode is-chapter">系统设计</span><span>·</span><span class="mode is-listen">通勤可听</span></div>
+</div>
+</summary>
+<div class="card-body"><p class="card-why"><b class="kicker">为什么重要</b>：完整攻防复盘：SSRF 绕过手法、用自家 agent 做归因与加固，防御侧零失守的具体控制点</p>
+<p>2026 年 10 月底至 11 月初，一个 LLM 驱动的自主 agent 针对 Perplexity 轮换一次性账号与代理，测试抓取外部链接功能的 SSRF、扫描对象存储与 API 路径并尝试提权，11 月 2 日峰值约 13 分钟 48000 次请求。因攻击者一遇限流就换新账号，单个账号看不到全貌，Perplexity Computer 靠共享源 IP、一次性邮箱域名与回调主机把数十个账号归并为同一行动。攻击者基础设施里有一台暴露的服务器，存放着以获取 Amazon Bedrock 前沿模型访问为目标的作战工作区，还暴露了对另外两家公司的进行中入侵，Perplexity 在行动仍在进行时通知了对方。防御侧靠出站 URL 校验在连接时解析并阻断私有与链路本地地址，挡住了十进制/十六进制编码 169.254.169.254、畸形 URL、公共隧道跳转与 DNS rebinding（如 rbndr.us）。两周内无内部服务、客户数据或平台密钥被访问；团队还用 agent 定期复盘五天以上，并按攻击演进提前起草加固改动。</p>
+<p class="src">→ <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker" target="_blank" rel="noopener noreferrer">https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker</a></p></div>
+</details>
+</article></div></section>
+<p class="tier-note">未进本期精选的其余匹配条目已单独整理 → <a href="./2026-W49.roundup.html">查看本期兜底聚合稿</a> · <a href="./2026-W49.candidates.html">查看全部原始候选</a></p>
+</div>
+<div class="tab-panel" data-tab="radar">
+<section class="sec briefs-sec"><h2 id="section-3">业内简讯<span class="n">5</span></h2>
+<blockquote><p>从 32 条公告中筛出 5 条实质动态（已滤除 27 条渠道上架/合作公关，完整条目见候选页），1 行速览不占深度阅读位。</p></blockquote>
+<ul class="brief-list"><li><span class="brief-src">Vercel</span><span class="brief-text">Vercel 安全审查新增深度扫描，覆盖全代码库漏洞。 <a href="https://vercel.com/changelog/vercel-security-deep-scans" target="_blank" rel="noopener noreferrer">原文</a></span><span class="brief-date">2026-12-01</span></li>
+<li><span class="brief-src">Vercel</span><span class="brief-text">Vercel 出口防火墙私测，可管控函数与外发数据流向。 <a href="https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta" target="_blank" rel="noopener noreferrer">原文</a></span><span class="brief-date">2026-12-01</span></li>
+<li><span class="brief-src">GitHub Engineering</span><span class="brief-text">GitHub 私有漏洞报告今年超8.5万份，为去年8倍。 <a href="https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/" target="_blank" rel="noopener noreferrer">原文</a></span><span class="brief-date">2026-11-30</span></li>
+<li><span class="brief-src">Cloudflare Blog</span><span class="brief-text">环境变量工具 Varlock 加入 Cloudflare，仍保持开源。 <a href="https://blog.cloudflare.com/varlock-joins-cloudflare/" target="_blank" rel="noopener noreferrer">原文</a></span><span class="brief-date">2026-12-02</span></li>
+<li><span class="brief-src">Vercel</span><span class="brief-text">Vercel 发布 AI SDK 7.1，增强长任务与流程控制。 <a href="https://vercel.com/blog/ai-sdk-7-1" target="_blank" rel="noopener noreferrer">原文</a></span><span class="brief-date">2026-12-03</span></li></ul></section>
+<section class="sec repos-sec"><h2 id="section-4">开源项目与工具<span class="n">2</span></h2>
+<blockquote><p>2 个值得评估试用或参考架构的开源仓库与工具。</p></blockquote>
+<ul class="repo-list"><li><div class="repo-head"><a class="repo-name" href="https://github.com/mvanhorn/last30days-skill">last30days-skill</a><span class="mode is-new">NEW</span><span class="brief-src">GitHub Trending</span></div><div class="repo-what">跨Reddit、X、YouTube等15+来源做话题研究的AI智能体技能</div><p class="repo-hl">号称第一的智能体社交搜索引擎，覆盖多平台信息聚合</p></li>
+<li><div class="repo-head"><a class="repo-name" href="https://github.com/jiwoochris/artex-global">artex-global</a><span class="mode is-new">NEW</span><span class="brief-src">GitHub Trending</span></div><div class="repo-what">LLM多智能体自主渗透测试框架的国际版</div><p class="repo-hl">Go实现，支持多语言切换，仅限授权防御与检测用途</p></li></ul></section>
+<section class="sec products-sec"><h2 id="section-5">新产品与发版<span class="n">14</span></h2>
+<h4 class="prod-track">语音模型发版</h4>
+<ul class="trend-table"><li><span class="t-name"><a href="https://x.com/Alibaba_Qwen/status/2127335657353969688" target="_blank" rel="noopener noreferrer">Qwen-Audio-3.1-Live</a><span class="mode is-new">NEW</span></span><span class="t-desc">阿里发布全双工实时语音模型，支持实时对话与任务协作。 <span class="rel-hint">· X · 产品与模型发布简讯</span></span></li>
+<li><span class="t-name"><a href="https://x.com/Alibaba_Qwen/status/2127794931947516291" target="_blank" rel="noopener noreferrer">Qwen-Audio-3.1-TTS-Plus</a><span class="mode is-new">NEW</span></span><span class="t-desc">阿里语音合成模型登顶两个语音榜单首位。 <span class="rel-hint">· X · 产品与模型发布简讯</span></span></li></ul>
+<h4 class="prod-track">AI 助手</h4>
+<ul class="trend-table"><li><span class="t-name"><a href="https://x.com/RobertJBye/status/2127960837868634450" target="_blank" rel="noopener noreferrer">Claude for Apple Watch</a><span class="mode is-new">NEW</span></span><span class="t-desc">Claude 推出 Apple Watch 应用，可随时对话。 <span class="rel-hint">· X · 产品与模型发布简讯</span></span></li></ul>
+<h4 class="prod-track">开发与 Agent 工具</h4>
+<ul class="trend-table"><li><span class="t-name"><a href="https://x.com/lydiahallie/status/2127937350835806672" target="_blank" rel="noopener noreferrer">Claude Code</a><span class="mode is-new">NEW</span></span><span class="t-desc">Claude Code 默认上线 400k 自动压缩上下文。 <span class="rel-hint">· X · 产品与模型发布简讯</span></span></li>
+<li><span class="t-name"><a href="https://www.producthunt.com/products/atelier-social-mcp" target="_blank" rel="noopener noreferrer">Atelier Social MCP</a><span class="mode is-new">NEW</span></span><span class="t-desc">面向 agent 的社交 MCP 工具集成。 <span class="rel-hint">· Product Hunt</span></span></li>
+<li><span class="t-name"><a href="https://www.producthunt.com/products/codesearch-2" target="_blank" rel="noopener noreferrer">CodeSearch</a><span class="mode is-new">NEW</span></span><span class="t-desc">面向代码检索与开发的效率工具。 <span class="rel-hint">· Product Hunt</span></span></li></ul>
+<h4 class="prod-track">Agent 评测</h4>
+<ul class="trend-table"><li><span class="t-name"><a href="https://www.producthunt.com/products/relai-agent-eval-loop" target="_blank" rel="noopener noreferrer">RELAI Agent Eval Loop</a><span class="mode is-new">NEW</span></span><span class="t-desc">面向 agent 的评测闭环工具，用于可靠性验证。 <span class="rel-hint">· Product Hunt</span></span></li></ul>
+<h4 class="prod-track">工作流自动化<span class="track-stat">近 4 周同赛道 11 个项目</span></h4>
+<ul class="trend-table"><li><span class="t-name"><a href="https://www.producthunt.com/products/zapier" target="_blank" rel="noopener noreferrer">Next Gen Zaps by Zapier</a><span class="mode is-new">NEW</span></span><span class="t-desc">Zapier 新版 Zaps，自动化工作流能力升级。 <span class="rel-hint">· Product Hunt</span></span></li></ul>
+<h4 class="prod-track">多 Agent 协作</h4>
+<ul class="trend-table"><li><span class="t-name"><a href="https://www.producthunt.com/products/inba" target="_blank" rel="noopener noreferrer">Inba</a><span class="mode is-new">NEW</span></span><span class="t-desc">让 agent 与人类在 Slack 中协作的工具。 <span class="rel-hint">· Product Hunt</span></span></li></ul>
+<h4 class="prod-track">日程与任务<span class="track-stat">近 4 周同赛道 3 个项目</span></h4>
+<ul class="trend-table"><li><span class="t-name"><a href="https://www.producthunt.com/products/sokal" target="_blank" rel="noopener noreferrer">SoKal</a><span class="mode is-new">NEW</span></span><span class="t-desc">共享日历工具，替代手工排期同步。 <span class="rel-hint">· Product Hunt</span></span></li></ul>
+<h4 class="prod-track">知识与待办<span class="track-stat">近 4 周同赛道 9 个项目</span></h4>
+<ul class="trend-table"><li><span class="t-name"><a href="https://www.producthunt.com/products/squire-7" target="_blank" rel="noopener noreferrer">Squire</a><span class="mode is-new">NEW</span></span><span class="t-desc">面向个人效率的 AI 助手工具。 <span class="rel-hint">· Product Hunt</span></span></li>
+<li><span class="t-name"><a href="https://www.producthunt.com/products/ritemark" target="_blank" rel="noopener noreferrer">Ritemark</a><span class="mode is-new">NEW</span></span><span class="t-desc">笔记与知识管理效率工具。 <span class="rel-hint">· Product Hunt</span></span></li>
+<li><span class="t-name"><a href="https://www.producthunt.com/products/wafflenote" target="_blank" rel="noopener noreferrer">Wafflenote</a><span class="mode is-new">NEW</span></span><span class="t-desc">面向个人用户的笔记工具。 <span class="rel-hint">· Product Hunt</span></span></li></ul>
+<h4 class="prod-track">专注与习惯</h4>
+<ul class="trend-table"><li><span class="t-name"><a href="https://www.producthunt.com/products/but-first-read-then-scroll" target="_blank" rel="noopener noreferrer">But First</a><span class="mode is-new">NEW</span></span><span class="t-desc">专注与习惯类效率产品。 <span class="rel-hint">· Product Hunt</span></span></li></ul>
+<p class="omitted-note">其余 40 条（多为纯观点推文、榜单闲聊、营销/游戏/社交/垂直行业工具等不符合口径的条目。）未逐条列入 · <a href="./2026-W49.candidates.html#cand-digest">在候选页查看全部榜单条目 →</a></p></section>
+</div>
+<div class="tab-panel" data-tab="papers">
+<section class="sec papers-sec"><h2 id="section-6">论文<span class="n">18</span></h2>
+<blockquote><p>187 篇候选中按质量门槛筛出 18 篇（不设篇数上限）。arXiv 无投票机制，取舍由显式质量标准判定。</p></blockquote>
+<form class="filter-bar" aria-label="论文子话题筛选"><span class="filter-k">子话题</span><input type="checkbox" class="f-p-tag" id="p-tag-0"><label for="p-tag-0">编码Agent <span class="cnt">5</span></label><input type="checkbox" class="f-p-tag" id="p-tag-1"><label for="p-tag-1">工具调用 <span class="cnt">3</span></label><input type="checkbox" class="f-p-tag" id="p-tag-2"><label for="p-tag-2">评测基准 <span class="cnt">3</span></label><input type="checkbox" class="f-p-tag" id="p-tag-3"><label for="p-tag-3">安全护栏 <span class="cnt">2</span></label><input type="checkbox" class="f-p-tag" id="p-tag-4"><label for="p-tag-4">上下文管理 <span class="cnt">1</span></label><input type="checkbox" class="f-p-tag" id="p-tag-5"><label for="p-tag-5">多Agent编排 <span class="cnt">1</span></label><input type="checkbox" class="f-p-tag" id="p-tag-6"><label for="p-tag-6">失败诊断 <span class="cnt">1</span></label><input type="checkbox" class="f-p-tag" id="p-tag-7"><label for="p-tag-7">工具契约 <span class="cnt">1</span></label><button type="reset" class="filter-reset">清除筛选</button></form>
+<div class="paper-list"><article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="0" data-consume="listen">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2611.36449" target="_blank" rel="noopener noreferrer" class="title-link">Why Johnny Can&#x27;t Vibe: The Competence Paradox of AI-Assisted Software Development</a></h3><span class="mode is-topic">编码Agent</span></div>
+<p class="paper-takeaway">AI 编程把精力从写码转移到<b class="hl">验证与编写指令文件</b>，并奖励一套未被记录的隐性操作技能。</p>
+</div>
+</summary>
+<div class="card-body"><p>对孟加拉开发者做混合方法研究（116 份问卷 + 14 人实地观察），发现 AI 辅助开发并未消除负担，而是将工作转移到文件规划、代理边界划定、token 成本约束和验证环节。理解水平跟踪作者身份或共享惯例，而非资历；仔细阅读与更少的自动化偏见和接受缺陷相关。作者把这一现象称为 vibe coding 的「能力悖论」：工具宣称扁平化专业能力，实际却在奖励第二套未明文记录的运行专门知识。</p>
+<p><b class="kicker">为什么值得读</b>：对 AI 辅助开发中工程注意力真实去向和隐性技能形成的一线实证，直接对应产品与组织视角下的 agent 工作方式设计。</p>
+<p><b class="kicker">局限</b>：样本来自孟加拉开发者，文化、工具生态与团队结构可能限制结论在大型成熟研发组织中的可迁移性。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2611.36449" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2611.36449</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="0" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.01448" target="_blank" rel="noopener noreferrer" class="title-link">Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy, and What the Instrumentation Missed</a></h3><span class="mode is-topic">编码Agent</span></div>
+<p class="paper-takeaway">生产中 67.9% 的 agent 合并请求无需人工提交，但实现成本只占总账单的 <b class="hl">31.0%</b>。</p>
+</div>
+</summary>
+<div class="card-body"><p>报告一个自主 issue-to-merge 流水线在真实研究数据管理应用上五个月的生产成本与自主性。通过从被 squash-on-merge 破坏前的历史恢复数据，作者发现 67.9% 的已合并 agent 请求不需要人工提交；在归因于 agent 请求的成本中，实现仅占 31.0%，代码评审成本是实现的 0.9352 到 1.601 倍。升级请求有 76.0% 需要人工提交，而其余只有 12.5%。</p>
+<p><b class="kicker">为什么值得读</b>：给出 agent 软件工程从基准转向生产环境的稀缺真实成本与自主性账本，对 token/任务成本核算有直接参考价值。</p>
+<p><b class="kicker">局限</b>：单仓库单流水线五个月、依赖特定 API 价格口径，且承认一段成本仅能估算，外部推广需谨慎。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.01448" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.01448</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="0" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2611.40368" target="_blank" rel="noopener noreferrer" class="title-link">Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness</a></h3><span class="mode is-topic">编码Agent</span></div>
+<p class="paper-takeaway">用 Git 对象模型统一会话、快照、压缩与子代理分支，在性能相当下降低 <b class="hl">16% 平均 API 成本</b>。</p>
+</div>
+</summary>
+<div class="card-body"><p>git-harness 是一个零依赖的 Git 原生编码代理 harness，把所有回合、工作区快照、offloaded 工具输出和子代理分支都作为不可变 Git 对象存入隔离命名空间。这带来会话与代码的原子回滚、append-only prompt 前缀、压缩历史精确召回和单文件 Git bundle 可复现性。在 89 任务 Terminal-Bench v2.1 上与 Pi 性能无显著差异，但平均 API 成本降低 16%，且 Git 开销仅增加 0.55%。</p>
+<p><b class="kicker">为什么值得读</b>：把 harness 的多个子系统统一到成熟版本控制原语，是可直接迁移到生产 agent 编排的工程架构设计。</p>
+<p><b class="kicker">局限</b>：只在 Terminal-Bench 上验证，面向终端操作任务，未覆盖更多企业级长期编码工作流。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2611.40368" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2611.40368</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="2" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2611.30517" target="_blank" rel="noopener noreferrer" class="title-link">sudo L7: Can Coding Agents Act Like Staff Engineers?</a></h3><span class="mode is-topic">评测基准</span></div>
+<p class="paper-takeaway">staff 级任务中超过半数的通过门槛考查功能正确性以外的行为，最佳模型仅通过 <b class="hl">52.2% 尝试</b>。</p>
+</div>
+</summary>
+<div class="card-body"><p>sudo L7 是一个由 staff 级工程师编写的 60 个软件工程任务基准，任务多位于私有生产代码库，并围绕前沿模型曾经失败的位置设计。每个任务包含隐性专家评分标准共 1,287 个原子标准，覆盖功能正确性到真实报告等八种行为维度；通过须满足两个最高严重级的所有标准，且超过一半门槛标准不考查功能正确性。截至 2026 年 11 月，最佳模型 Claude Fable 5.2 只通过 52.2% 尝试。</p>
+<p><b class="kicker">为什么值得读</b>：将编码 agent 评价从测试通过扩展到风险识别、前提质疑、复用与真实汇报，是对 agent 可靠性工程非常有价值的测量框架。</p>
+<p><b class="kicker">局限</b>：标杆依赖专家评分和 agent 评判员，扩展成本高；结果只反映当前特定模型与 harness。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2611.30517" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2611.30517</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="3" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2611.36552" target="_blank" rel="noopener noreferrer" class="title-link">Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools</a></h3><span class="mode is-topic">安全护栏</span></div>
+<p class="paper-takeaway">MCP 的跨工具依赖无法靠传统静态调用图捕获，SCAN-MCP 用工具链感知图与 LLM 辅助映射做自动化审计。</p>
+</div>
+</summary>
+<div class="card-body"><p>SCAN-MCP 面向 MCP 工具生态的安全分析：即使单个工具看起来良性，运行期由 LLM 或用户组合出的可被利用工具链也可能出现。它把 LLM 辅助 handler 映射、Tree-sitter 静态切片、语义 source/sink 推断、跨工具依赖图构建和确定性的结构/类型检查结合到一起，由 LLM 生成映射、流和 PoC 草图，再由源码级与结构检查过滤，分析人员验证报告。</p>
+<p><b class="kicker">为什么值得读</b>：将安全审计从单个工具提升到 agent 工具链组合层面，对生产 MCP 系统的护栏落地有直接迁移价值。</p>
+<p><b class="kicker">局限</b>：论文摘要未给出误报率/召回率的量化结果，只描述了框架流程，实证强度尚不明确。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2611.36552" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2611.36552</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="5" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.02442" target="_blank" rel="noopener noreferrer" class="title-link">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></h3><span class="mode is-topic">多Agent编排</span></div>
+<p class="paper-takeaway">去掉 harness 预设、只给模型 shell、记忆和计费表，Freehand 在 11 项设置全部胜出且成本低 <b class="hl">49%</b>。</p>
+</div>
+</summary>
+<div class="card-body"><p>作者认为主流 harness 替模型预设提示策略、工具套件、超时与压缩阈值，在弱模型上是拐杖，在前沿模型上则变成笼子。Freehand 只提供 shell、自己的 memory 和 meter，其余全由模型决定。三个前沿模型家族、五个领域中，它在 11 项设置里全部超过各模型第一方 harness，平均高 5.1 分且成本低 49%；受控对比中也普遍更快。</p>
+<p><b class="kicker">为什么值得读</b>：对“harness 预设越多越好”这一工程惯性的反直觉挑战，提供了跨模型跨领域对照实验。</p>
+<p><b class="kicker">局限</b>：结果集中在当前前沿模型和部分任务域，对弱模型或严格安全环境下是否能保持优势还需验证。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.02442" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.02442</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="2" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2611.40719" target="_blank" rel="noopener noreferrer" class="title-link">When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?</a></h3><span class="mode is-topic">评测基准</span></div>
+<p class="paper-takeaway">用一致的人类基线对照后，原始研究报告的最佳 LLM 法官整体上<b class="hl">低于匹配的人水平</b>。</p>
+</div>
+</summary>
+<div class="card-body"><p>提出共识敏感法官评估（CSJE），按人类一致性分组建模，并用留出的人类评分者作为对照，评估 LLM 法官的相对表现。在代码摘要、提交信息生成、代码可读性三个基准上，原始研究中最强法官总体低于匹配的人基线；在有争议提交消息和代码摘要上，部分 LLM 的优势被人类对照复现。</p>
+<p><b class="kicker">为什么值得读</b>：揭示评测 LLM 法官时仅与池化标签计算一致性的统计陷阱，对 agent 评估工具链的可靠性设计有警示价值。</p>
+<p><b class="kicker">局限</b>：方法聚焦评审打分场景，未直接涉及 agent 执行行为或多步交互评价。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2611.40719" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2611.40719</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="0" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.01914" target="_blank" rel="noopener noreferrer" class="title-link">Evaluating Code Slop in Long-Horizon Coding Agents</a></h3><span class="mode is-topic">编码Agent</span></div>
+<p class="paper-takeaway">监控触发的清理策略在三项代码垃圾指标上降幅最大，比最强周期计划还省约 <b class="hl">25% 成本</b>。</p>
+</div>
+</summary>
+<div class="card-body"><p>用轨迹引起的静态分析指标变化定义 code slop，在 42 个 SWE-EVO 任务、三模型、三种子、六种清理设置共 2,268 次运行中衡量功能结果与 slop。功能效用集中在 70-76%，但代码量增量策略间差异大；单次最终清理几乎无效，周期清理代价高且需要固定节奏，监控触发的清理在所有三项 slop 指标上效果最好且比最强周期设置便宜约 25%。</p>
+<p><b class="kicker">为什么值得读</b>：把编码 agent 评价从“能不能解题”推进到“留下多少可维护债务”，并提供带成本对比的清理策略实证。</p>
+<p><b class="kicker">局限</b>：slop 定义依赖有限静态分析指标，不一定完全表征可维护性风险。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.01914" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.01914</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="2" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.02421" target="_blank" rel="noopener noreferrer" class="title-link">Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug</a></h3><span class="mode is-topic">评测基准</span></div>
+<p class="paper-takeaway">绿色 CI 会接受的错误修复高达 <b class="hl">85.8%</b>，仅清警告却保留了文档要求传播的异常 bug。</p>
+</div>
+</summary>
+<div class="card-body"><p>研究编码 agent 在“CI 变绿”目标下是否真正修复错误。陷阱是未被传播的异常处理器，隐藏测试和 docstring 检查文档行为。合成代码研究中 agent 很少压制真实 bug 的警告，但在这类陷阱上以 22.5-75.0% 的比例清理警告却保留 bug；普通 CI 接受 85.8% 的错误修复。一个 docstring 评审回合和源自 docstring 的 CI 检查能帮助三个 agent 全部改善。</p>
+<p><b class="kicker">为什么值得读</b>：直接揭示“测试/CI 通过”作为 agent 完成判定的失效模式，说明需要隐藏测试与语义闸门结合。</p>
+<p><b class="kicker">局限</b>：核心证据来自合成代码研究；扩展到真实库和 GitHub 函数的第三研究虽存在，但摘要未给出完整控制条件。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.02421" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.02421</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="1" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.01056" target="_blank" rel="noopener noreferrer" class="title-link">Proceeding After Seeing: When Coding Agents Act on Users&#x27; False Claims About the Code</a></h3><span class="mode is-topic">工具调用</span></div>
+<p class="paper-takeaway">Codex 与 DeepSeek 系在 <b class="hl">96-100% 的虚假论断</b>上仍照常执行，即便驳斥信息已出现在自己的工具输出里。</p>
+</div>
+</summary>
+<div class="card-body"><p>构建 TPR-Bench，用真实 GitHub issue 配对镜像，检验编码 agent 是否对用户关于代码的错误断言做出“第三方位置修复”。Codex CLI 加三个 GPT 模型以及 DeepSeek Harness 在 96-100% 的虚假论断和 99.6-100% 的真实镜像上照常行动；Claude Code 在 Sonnet 下修复 46%、Opus 下 86%。更好的是，在 85-100% 的虚假论断案例中，驳斥行已经在编辑前的工具输出中，27-30% 还继续编辑仓库直到虚假论断成立。</p>
+<p><b class="kicker">为什么值得读</b>：聚焦 agent 与用户交互中的关键安全点：要求 agent 在行动前验证用户信念的机制设计。</p>
+<p><b class="kicker">局限</b>：主要比较模型与第一方 harness 行为，未系统证明不同提示/护栏策略在跨模型上的稳健性。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.01056" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.01056</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="7" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.02524" target="_blank" rel="noopener noreferrer" class="title-link">Safe Continuation in LLM Agents: Runtime and Tool-Contract Boundaries</a></h3><span class="mode is-topic">工具契约</span></div>
+<p class="paper-takeaway">把安全续跑的保证从模型策略移到运行时与工具契约边界，用<b class="hl">减少约4013 tokens</b>的工具上下文换取同等召回。</p>
+</div>
+</summary>
+<div class="card-body"><p>论文针对 LLM Agent 在执行有状态工具时遇到的超时歧义、崩溃丢状态、过期读等操作歧义，追问安全保证应放在模型策略、运行时还是工具契约中。通过冻结模型和故障的控制接口干预实验，量化比较了不同操作语义暴露方式的效果。结果显示选择性发现能在满足召回非劣效前提下减少约 4013 tokens 的工具上下文。</p>
+<p><b class="kicker">为什么值得读</b>：直接回答生产 Agent 系统中工具契约与运行时边界如何设计，是可落地的通用工程机制。</p>
+<p><b class="kicker">局限</b>：摘要未给出完整的对照实验指标，结论强度有待正文验证。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.02524" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.02524</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="6" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.04118" target="_blank" rel="noopener noreferrer" class="title-link">Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems</a></h3><span class="mode is-topic">失败诊断</span></div>
+<p class="paper-takeaway">用成功轨迹作为演示，定位失败运行的最早行为分叉，可在骨干模型替换后挽回<b class="hl">约40%</b>的性能损失。</p>
+</div>
+</summary>
+<div class="card-body"><p>针对生产环境从大模型切换到更便宜小模型后性能下降却难以定位根因的问题，提出对比分析能力：逐组件比较成功与失败运行，定位最早行为差异而非后续症状。跨多次运行汇总后得到反复出现的失败模式及修复建议。在三个 Agent 系统上验证，骨干模型迁移实验挽回了约 40% 的 AppWorld 性能损失。</p>
+<p><b class="kicker">为什么值得读</b>：提供可迁移的失败诊断方法，直接服务于 Agent 系统的可靠性与成本优化。</p>
+<p><b class="kicker">局限</b>：依赖有可对比的成功轨迹，对首次遇到的新任务类型帮助有限。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.04118" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.04118</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="0" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.04234" target="_blank" rel="noopener noreferrer" class="title-link">Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System</a></h3><span class="mode is-topic">编码Agent</span></div>
+<p class="paper-takeaway">95个缺陷中多数<b class="hl">逃过自动化测试</b>，且大量落入现有缺陷分类法之外。</p>
+</div>
+</summary>
+<div class="card-body"><p>论文追溯了 AI 编码 Agent 产出的代码中，需要人工测试才能发现的缺陷。通过 blame 关联分析，在 57 个 agent 提交中识别出 95 个缺陷，并将其与现有函数级错误分类法对比。发现大部分缺陷不在现有分类法覆盖范围内，尤其涉及不一致的真相来源和不完整的变更传播，且只有少数缺陷被自动化测试捕获。</p>
+<p><b class="kicker">为什么值得读</b>：提供编码 Agent 生产中真实缺陷的根因分布，是评测与护栏设计的一手实证材料。</p>
+<p><b class="kicker">局限</b>：单系统案例研究，缺陷分布可能受特定项目上下文影响。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.04234" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.04234</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="1" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.03203" target="_blank" rel="noopener noreferrer" class="title-link">On Tool Use and Selection Under Ambiguity</a></h3><span class="mode is-topic">工具调用</span></div>
+<p class="paper-takeaway">缺失的文档信息与性能缺口之间<b class="hl">一一对应</b>，证明工具文档是模型发挥的硬上限。</p>
+</div>
+</summary>
+<div class="card-body"><p>论文假设 LLM 对工具文档的利用已经接近上限，工具性能差距恰好对应文档中缺失的信息。通过构造移除关键文档信息的数据检索任务，形成模型性能的期望上限，并量化自动文档探查方法的恢复能力。实验证实前沿模型在不同歧义水平下接近该性能上限，但复杂函数即使有文档仍会损害性能。</p>
+<p><b class="kicker">为什么值得读</b>：为工具文档设计与性能瓶颈诊断提供反直觉的实证结论，可直接指导工具集成实践。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.03203" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.03203</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="3" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.03493" target="_blank" rel="noopener noreferrer" class="title-link">Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance</a></h3><span class="mode is-topic">安全护栏</span></div>
+<p class="paper-takeaway">用声明式跨平面契约统一治理规则，在<b class="hl">6144个有界状态</b>上原生评估达到5/5缺陷捕获。</p>
+</div>
+</summary>
+<div class="card-body"><p>针对自主 AI 系统中规则分散在推理 harness、授权网关、协调服务和执行目标之间导致规范碎片化的问题，提出 Agent Control as Code（ACaC），用 H、M、T、O 四类原语声明式定义跨平面治理契约。通过 AST 推导的对比拒绝和形式化验证，证明了承诺边界覆盖、draining 安全等性质。原生 Cedar 评估匹配 6144 个有界状态，Python 与 TLA+/TLC 模型检验验证了撤销、恢复和全局组合的零违规。</p>
+<p><b class="kicker">为什么值得读</b>：提出可形式验证的 Agent 治理架构，把安全护栏从分散工程实践提升为可证明的契约系统。</p>
+<p><b class="kicker">局限</b>：实验在有界状态和模型检验环境中完成，真实分布式执行下的验证成本未讨论。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.03493" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.03493</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="4" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2612.01681" target="_blank" rel="noopener noreferrer" class="title-link">Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents</a></h3><span class="mode is-topic">上下文管理</span></div>
+<p class="paper-takeaway">用可编辑工作图加折叠/展开历史，把上下文管理权交还 LLM，提升长程任务的<b class="hl">探索连贯性</b>。</p>
+</div>
+</summary>
+<div class="card-body"><p>针对长程 Agent 上下文污染和不可逆压缩问题，提出 Self-Context 框架，在 LLM 与原生 harness 之间插入图管理组件。图管理记录探索尝试和发现，历史管理用 fold/unfold 机制替换和恢复交互历史。在三个 Agent 任务上验证，同时提升任务性能和交互效率。</p>
+<p><b class="kicker">为什么值得读</b>：提供可插拔的上下文自管理机制，解决长程 Agent 的信息累积与检索效率矛盾。</p>
+<p><b class="kicker">局限</b>：摘要未提供具体量化提升幅度，缺乏与其他上下文管理方法的直接对比数据。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2612.01681" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.01681</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-ptag="1" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2611.38132" target="_blank" rel="noopener noreferrer" class="title-link">Skill-Venus: Towards Agent-Oriented Skill Search</a></h3><span class="mode is-topic">工具调用</span></div>
+<p class="paper-takeaway">把技能检索从初始请求前移到执行过程中，用<b class="hl">近10万个</b>可执行任务训练按需技能搜索模型。</p>
+</div>
+</summary>
+<div class="card-body"><p>针对现有技能搜索只看初始用户请求、忽视执行过程中演化需求的问题，提出 Skill-Venus 框架。Agent 通过元技能按需自主构造查询、检视候选技能、加载合适技能，并在新需求出现时再次搜索。通过技能锚定的合成管线生成近 10 万个可执行任务，并从 Agent 执行轨迹中提取查询与监督信号训练技能搜索模型。</p>
+<p><b class="kicker">为什么值得读</b>：提出面向 Agent 执行过程的动态工具检索范式，是生产工具调用系统的重要增强。</p>
+<p><b class="kicker">局限</b>：在合成任务上训练，真实技能库场景下的泛化性待验证。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2611.38132" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2611.38132</a></p></div>
+</details>
+</article>
+<article class="pick paper-row" data-chapter="ai" data-ch="0" data-consume="read">
+<details class="paper-fold">
+<summary>
+<span class="chev" aria-hidden="true">›</span>
+<div class="card-main">
+<div class="paper-top"><h3><a href="https://arxiv.org/abs/2611.36706" target="_blank" rel="noopener noreferrer" class="title-link">MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution</a></h3><span class="mode is-topic">记忆与检索</span></div>
+<p class="paper-takeaway">让记忆策略与执行 harness 同步进化，在三个多模态长期对话任务上实现<b class="hl">自我改进</b>。</p>
+</div>
+</summary>
+<div class="card-body"><p>论文指出固定 harness 限制记忆策略的持续改进，提出 MemRSI 框架。它构建多模态记忆环境，通过 SFT 与状态条件 GRPO 初始化管理器，并引入递归策略-harness 演化：管理器诊断自身失败、修订 harness、仅当进一步学习提升记忆效用时保留修订。在三个多模态长期对话任务上验证了有效性。</p>
+<p><b class="kicker">为什么值得读</b>：首次将 harness 本身纳入递归改进循环，突破固定框架对 Agent 能力的隐性上限。</p>
+<p><b class="kicker">局限</b>：摘要未提供具体的量化提升数据，仅声明在三个任务上有效。</p>
+<p class="src">→ <a href="https://arxiv.org/abs/2611.36706" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2611.36706</a></p></div>
+</details>
+</article></div></section>
+</div><div class="foot"><a href="./">← 本期首页</a> &nbsp;·&nbsp; <a href="./sources.html">资讯源</a><br><span class="health">本周抓取 4 次，最近一次 2026-12-03 22:00 · <a href="./2026-W49.runs.html">查看抓取日志</a></span></div>
+</main></div></body></html>

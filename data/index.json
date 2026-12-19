@@ -1,6 +1,11 @@
 {
  "weeks": [
   {
+   "week": "2026-W51",
+   "file": "2026-W51.candidates.json",
+   "count": 450
+  },
+  {
    "week": "2026-W50",
    "file": "2026-W50.candidates.json",
    "count": 379
@@ -66,5 +71,5 @@
    "count": 515
   }
  ],
- "total": 6697
+ "total": 7147
 }
